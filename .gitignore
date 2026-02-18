@@ -1,0 +1,13 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Dataset (optional, keeps repo small)
+dataset/
+
+# OS files
+.DS_Store
+Thumbs.db
